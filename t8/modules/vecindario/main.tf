@@ -5,7 +5,7 @@ locals {
 resource "local_file" "subred" {
   for_each        = var.subredes
   filename        = "${path.root}/salida/${var.prefijo}-${each.key}.txt"
-  content         = "subred ${each.key} cidr=${each.value.cidr} ambiente=${var.prefijo}\n\n"
+  content         = "subred ${each.key} cidr=${each.value.cidr} ambiente=${var.prefijo}\n"
   file_permission = "0644"
 }
 

@@ -11,7 +11,7 @@ module "dev" {
   source  = "./modules/vecindario"
   prefijo = "dev"
   subredes = {
-    pub-a  = { cidr = "10.1.1.0/24",  publica = true }
+    pub-a  = { cidr = "10.1.1.0/24", publica = true }
     priv-a = { cidr = "10.1.11.0/24", publica = false }
   }
 }
@@ -20,8 +20,8 @@ module "prod" {
   source  = "./modules/vecindario"
   prefijo = "prod"
   subredes = {
-    pub-a  = { cidr = "10.0.1.0/24",  publica = true }
-    pub-b  = { cidr = "10.0.2.0/24",  publica = true }
+    pub-a  = { cidr = "10.0.1.0/24", publica = true }
+    pub-b  = { cidr = "10.0.2.0/24", publica = true }
     priv-a = { cidr = "10.0.11.0/24", publica = false }
     priv-b = { cidr = "10.0.12.0/24", publica = false }
   }
