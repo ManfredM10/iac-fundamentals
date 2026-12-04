@@ -1,0 +1,10 @@
+# Terraform: nunca subir state, planes ni providers descargados
+.terraform/
+*.tfstate
+*.tfstate.*
+*.tfplan
+crash.log
+
+# Archivos generados por los ejercicios
+*.txt
+salida/
